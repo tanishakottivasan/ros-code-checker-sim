@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# ROS / colcon
+build/
+install/
+log/
+
+# Test package artifacts
+test_packages/build/
+test_packages/install/
+test_packages/log/
+
+# Simulation outputs
+sim/output/
+sim_output/
+
+# OS
+.DS_Store
