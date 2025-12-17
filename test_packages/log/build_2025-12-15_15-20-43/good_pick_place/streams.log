@@ -1,0 +1,37 @@
+[1.052s] Invoking command in '/home/tanisha/ros-code-checker-sim/test_packages/good_pick_place': PYTHONPATH=/home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/good_pick_place build --build-base /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build install --record /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/install.log --single-version-externally-managed install_data
+[1.317s] running egg_info
+[1.318s] creating ../build/good_pick_place/good_pick_place.egg-info
+[1.318s] writing ../build/good_pick_place/good_pick_place.egg-info/PKG-INFO
+[1.319s] writing dependency_links to ../build/good_pick_place/good_pick_place.egg-info/dependency_links.txt
+[1.319s] writing entry points to ../build/good_pick_place/good_pick_place.egg-info/entry_points.txt
+[1.319s] writing requirements to ../build/good_pick_place/good_pick_place.egg-info/requires.txt
+[1.320s] writing top-level names to ../build/good_pick_place/good_pick_place.egg-info/top_level.txt
+[1.320s] writing manifest file '../build/good_pick_place/good_pick_place.egg-info/SOURCES.txt'
+[1.322s] reading manifest file '../build/good_pick_place/good_pick_place.egg-info/SOURCES.txt'
+[1.323s] writing manifest file '../build/good_pick_place/good_pick_place.egg-info/SOURCES.txt'
+[1.323s] running build
+[1.323s] running build_py
+[1.324s] creating /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build
+[1.324s] creating /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build/lib
+[1.324s] creating /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build/lib/good_pick_place
+[1.325s] copying good_pick_place/pick_place_node.py -> /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build/lib/good_pick_place
+[1.325s] copying good_pick_place/__init__.py -> /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build/lib/good_pick_place
+[1.325s] running install
+[1.326s] running install_lib
+[1.327s] creating /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/python3.10/site-packages/good_pick_place
+[1.327s] copying /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build/lib/good_pick_place/pick_place_node.py -> /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/python3.10/site-packages/good_pick_place
+[1.327s] copying /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build/lib/good_pick_place/__init__.py -> /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/python3.10/site-packages/good_pick_place
+[1.327s] byte-compiling /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/python3.10/site-packages/good_pick_place/pick_place_node.py to pick_place_node.cpython-310.pyc
+[1.328s] byte-compiling /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/python3.10/site-packages/good_pick_place/__init__.py to __init__.cpython-310.pyc
+[1.329s] running install_data
+[1.329s] creating /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/share/ament_index
+[1.329s] creating /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/share/ament_index/resource_index
+[1.329s] creating /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/share/ament_index/resource_index/packages
+[1.329s] copying resource/good_pick_place -> /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/share/ament_index/resource_index/packages
+[1.330s] copying package.xml -> /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/share/good_pick_place
+[1.330s] running install_egg_info
+[1.331s] Copying ../build/good_pick_place/good_pick_place.egg-info to /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/python3.10/site-packages/good_pick_place-0.0.0-py3.10.egg-info
+[1.333s] running install_scripts
+[1.358s] Installing pick_place_node script to /home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/good_pick_place
+[1.359s] writing list of installed files to '/home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/install.log'
+[1.386s] Invoked command in '/home/tanisha/ros-code-checker-sim/test_packages/good_pick_place' returned '0': PYTHONPATH=/home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tanisha/ros-code-checker-sim/test_packages/install/good_pick_place/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/good_pick_place build --build-base /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/build install --record /home/tanisha/ros-code-checker-sim/test_packages/build/good_pick_place/install.log --single-version-externally-managed install_data

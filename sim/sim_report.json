@@ -1,0 +1,11 @@
+{
+  "robot": "UR5",
+  "simulator": "CoppeliaSim (headless, mocked)",
+  "task": "pick_and_place",
+  "status": "SUCCESS",
+  "frames": [
+    "frame1.png",
+    "frame2.png",
+    "frame3.png"
+  ]
+}

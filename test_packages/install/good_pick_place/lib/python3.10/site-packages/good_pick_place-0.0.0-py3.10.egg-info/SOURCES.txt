@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../build/good_pick_place/good_pick_place.egg-info/PKG-INFO
+../build/good_pick_place/good_pick_place.egg-info/SOURCES.txt
+../build/good_pick_place/good_pick_place.egg-info/dependency_links.txt
+../build/good_pick_place/good_pick_place.egg-info/entry_points.txt
+../build/good_pick_place/good_pick_place.egg-info/requires.txt
+../build/good_pick_place/good_pick_place.egg-info/top_level.txt
+../build/good_pick_place/good_pick_place.egg-info/zip-safe
+good_pick_place/__init__.py
+good_pick_place/pick_place_node.py
+resource/good_pick_place
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

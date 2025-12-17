@@ -1,0 +1,1 @@
+Frame 0: robot arm at step 0

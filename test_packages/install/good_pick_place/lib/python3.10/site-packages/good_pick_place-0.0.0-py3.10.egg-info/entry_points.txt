@@ -1,0 +1,3 @@
+[console_scripts]
+pick_place_node = good_pick_place.pick_place_node:main
+
